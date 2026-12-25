@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Karachi Safe Route</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Karachi Safe Route</h1>
+  <input id="from" placeholder="Start (empty = my GPS location)">
+  <input id="to" placeholder="Destination, e.g. Clifton">
+  <button id="go">Find safer route</button>
+  <p id="msg">Demo data only. Risk zones are made up for testing.</p>
+</header>
+<div id="alert" role="alert" hidden></div>
+<main id="map"></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="zones.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
